@@ -1,0 +1,111 @@
+@use 'variables' as *;
+
+.card {
+  &__main {
+    // width: 23%;
+    width: 183px;
+    height: 280px;
+    position: relative;
+    background-color: rgb(249, 241, 241);
+    transition: all 0s;
+  }
+  &__image {
+    width: 100%;
+    height: 65%;
+    border-radius: 10px;
+    background-size: cover;
+    border: 2.5px solid transparent;
+  }
+
+  &__add-btn {
+    border: 0.5px solid #747171db;
+    padding: 7px 18px;
+    @include btnPrimary;
+  }
+  &__add-calc {
+    background-color: red;
+    padding: 7px 12px;
+    gap: 27px;
+    @include btnPrimary;
+    opacity: 0;
+    visibility: hidden;
+    box-sizing: border-box;
+  }
+  &__add-icon {
+    width: 18px;
+    display: inline-block;
+    margin-right: 3px;
+  }
+  &__body {
+    margin-top: 5px;
+    padding: 20px 5px;
+  }
+  &__icon-decrement {
+    padding: 6px 2px;
+    border-radius: 50%;
+    border: 2px solid rgb(210, 207, 207);
+  }
+  &__icon-increment {
+    padding: 2px 2px;
+    border-radius: 50%;
+    border: 2px solid rgb(210, 207, 207);
+  }
+
+  &__main {
+    &.active {
+      .card {
+        &__image {
+          border: 2.5px solid red;
+        }
+        &__add-calc {
+          opacity: 1;
+          visibility: visible;
+        }
+        &__add-btn {
+          opacity: 0;
+          visibility: hidden;
+        }
+      }
+    }
+  }
+}
+
+.Desert {
+  &__company {
+    color: rgb(123, 123, 123);
+    font-size: 11px;
+  }
+  &__name {
+    font-size: 1.2rem;
+    color: rgb(59, 58, 58);
+    text-transform: capitalize;
+  }
+  &__price {
+    font-size: 14px;
+    color: rgb(231, 97, 97);
+  }
+}
+
+// visibale card
+.visible {
+  opacity: 1;
+  visibility: visible;
+}
+.invisible {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (max-width: 447px) {
+  .card {
+    &__main {
+      width: 100%;
+    }
+    &__add-btn {
+      left: 30%;
+    }
+    &__add-calc {
+      left: 30%;
+    }
+  }
+}

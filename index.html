@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodie</title>
+
+    <!-- css link here -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- js link here -->
+    <script defer type="module" src="js/script.js"></script>
+
+    <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="./assets/fonts/stylesheet.css" />
+
+    <!-- google font here -->
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap");
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="header-text">Desserts</h1>
+
+      <div class="header">
+        <div class="header__left">
+          <!-- card container and design here -->
+          <!--
+          <div class="card__main">
+            <img
+              src="./images/image-cake-desktop.jpg"
+              alt="food image"
+              class="card__image"
+            />
+            <button class="card__add-btn">
+              <img
+                src="./images/icon-add-to-cart.svg"
+                alt="icon cart"
+                class="card__add-icon"
+              />
+              add to card
+            </button>
+            <button class="card__add-calc">
+              <img
+                src="./images/icon-decrement-quantity.svg"
+                alt=""
+                class="card__icon-decrement"
+              />
+              <span>1</span>
+              <img
+                src="./images/icon-increment-quantity.svg"
+                alt=""
+                class="card__icon-increment"
+              />
+            </button>
+
+            <div class="card__body">
+              <span class="Desert__company">waffle</span>
+              <h3 class="Desert__name">waffle with berries</h3>
+              <span class="Desert__price">4.5$</span>
+            </div>
+          </div>
+          -->
+        </div>
+
+        <!-- header right start from here -->
+        <div class="header__right">
+          <div class="order">
+            <h1 class="order__heading">
+              Your cart <span class="order__items">0</span>
+            </h1>
+
+            <ul class="orderList">
+              <img
+                src="./assets/images/illustration-empty-cart.svg"
+                class="orderList__empty-image"
+                alt=""
+              />
+              <!-- order list items -->
+              <!--
+              <li class="orderList__items">
+                <h1 class="orderList__heading">salted caramel browine</h1>
+                <span class="orderList__qantity">1X</span>
+                <span class="orderList__pricePerpice">4.56$</span>
+                <span class="orderList__priceTotal">458$</span>
+                <i class="fa-solid fa-xmark-circle orderList__close"></i>
+              </li>
+              -->
+            </ul>
+
+            <p class="orderList__empty-text">
+              your added item will appear here
+            </p>
+
+            <div class="order__delevery invisible">
+              <div class="total">
+                <h4 class="total__text">Total amount</h4>
+                <span class="total__money">0$</span>
+              </div>
+
+              <div class="delevery">
+                <img
+                  src="./images/icon-carbon-neutral.svg"
+                  class="delevery__image"
+                  alt=""
+                />
+                <!--
+                <svg class="delevery__image">
+                  <use xlink:href="./assets/icons.svg#icon-icon-carbon-neutral"></use>
+                </svg>
+                -->
+                this is &nbsp;
+                <a href="" class="delevery__link">carbon neutral&nbsp;</a>
+                delivery
+              </div>
+
+              <div class="delevery__btn">
+                <button class="delevery__button">confirm order</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

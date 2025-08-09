@@ -1,0 +1,13 @@
+@mixin btnPrimary {
+  position: absolute;
+  top: 58%;
+  left: 17%;
+  border-radius: 26px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+}
